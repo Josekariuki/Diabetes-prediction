@@ -5,7 +5,6 @@ features and **explains every prediction** using SHAP. Built with a clinician's 
 for what makes a medical model trustworthy: not just accuracy, but interpretability
 and a screening-appropriate decision threshold.
 
-**Live app:** _add your Streamlit Cloud link here_
 
 ---
 
